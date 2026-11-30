@@ -1,1 +1,0 @@
-[TRIGGER], comic illustration, monochrome ink style. A diagram showing the internal components of a computer system. The diagram includes: 1. **Python Orchestration Plane**: A box with a label indicating it’s part of the Python or Control Plane. 2.
